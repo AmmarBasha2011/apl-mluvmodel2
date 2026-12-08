@@ -1,0 +1,20 @@
+{
+  "name": "mluvmodel2",
+  "package": "mluvmodel2",
+  "version": "1.0.0",
+  "title": "مكتبة mluvmodel2 — مكتبة mluvmodel2 للغة APL للغة APL",
+  "description": "مكتبة mluvmodel2 للغة APL. كلمات عربية للغة APL تلف حزمة mluvmodel2.",
+  "entry": "mluvmodel2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mluvmodel2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mluvmodel2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mluvmodel2"
+}
