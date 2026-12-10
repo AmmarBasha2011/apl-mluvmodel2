@@ -3,7 +3,7 @@
  "package": "mluvmodel2",
  "version": "1.0.0",
  "title": "مكتبة mluvmodel2 للغة APL",
- "description": "مكتبة mluvmodel2 للغة APL. كلمات عربية للغة APL تلف حزمة mluvmodel2.",
+ "description": "دوال تعليمية للتعلّم الآلي والشبكات العصبية بأسماء عربية: تمارين مرقّمة ومتسلسلة.",
  "entry": "mluvmodel2_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
